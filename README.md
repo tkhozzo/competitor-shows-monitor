@@ -32,6 +32,7 @@ Rules applied:
 - Skips `tbc` rows, cancelled (`N/A`) rows, and loose note rows without a month.
 - Trims country names and merges `United States` into `USA`.
 - Merges `United Kingdom` into `UK`, and `Turkey` into `Turkiye`.
+- Corrects `HomeDeco Kazakhstan` in `Almaty` to `Kazakhstan`.
 - Corrects swapped entries where Country is `Hochiminh City` or `Ho Chi Minh City`: Country becomes `Vietnam` and City becomes `Ho Chi Minh City`.
 - Changes `Utah` and `North Carolina` in the Country column to `USA`, keeping the state in the City field.
 - Parses `Month` + `Date` into ISO `startDate` / `endDate`, keeping the original text as `dateDisplay`.

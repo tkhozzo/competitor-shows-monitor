@@ -213,6 +213,8 @@ def main() -> int:
         country_raw = raw["country"]
         country = normalize_country(country_raw)
         cleaned_country = clean_text(country_raw)
+        if name.lower() == "homedeco kazakhstan" and (clean_text(raw["city"]) or "").lower() == "almaty":
+            country = "Kazakhstan"
         if cleaned_country and country != cleaned_country:
             country_normalized[f"{cleaned_country} -> {country}"] += 1
         if isinstance(country_raw, str) and country_raw.strip().lower() == "united states":

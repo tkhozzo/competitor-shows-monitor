@@ -35,7 +35,6 @@ describe('country and city normalization', () => {
     [55, 'Istanbul', 'Turkiye'],
     [90, 'Istanbul', 'Turkiye'],
     [107, 'Istanbul', 'Turkiye'],
-    [118, 'Almaty', 'Turkiye'],
     [210, 'Istanbul', 'Turkiye'],
     [306, 'Istanbul', 'Turkiye'],
     [316, 'Istanbul', 'Turkiye'],
@@ -58,5 +57,10 @@ describe('country and city normalization', () => {
     [264, 'Raleigh, North Carolina', 'Raleigh Convention Center'],
   ])('row %i is in the USA and keeps its state in the city', (row, city, location) => {
     expect(byRow(row)).toMatchObject({ country: 'USA', city, location })
+  })
+  it('places HomeDeco Kazakhstan in Almaty, Kazakhstan', () => {
+    const matches = shows.filter((s) => s.name === 'HomeDeco Kazakhstan')
+    expect(matches).toHaveLength(1)
+    expect(matches[0]).toMatchObject({ country: 'Kazakhstan', city: 'Almaty' })
   })
 })
