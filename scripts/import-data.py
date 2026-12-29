@@ -58,7 +58,20 @@ MONTHS = {
 }
 MONTH_ABBR = {v: k.capitalize() for k, v in MONTHS.items() if k != "sept"}
 
-COUNTRY_ALIASES = {"united states": "USA"}
+COUNTRY_ALIASES = {
+    "united states": "USA",
+    "uk": "UK",
+    "united kingdom": "UK",
+    "turkey": "Turkiye",
+    "turkiye": "Turkiye",
+    "hochiminh city": "Vietnam",
+    "ho chi minh city": "Vietnam",
+    "utah": "USA",
+    "north carolina": "USA",
+}
+US_STATES = {"utah": "Utah", "north carolina": "North Carolina"}
+US_STATE_ABBR = {"Utah": "ut", "North Carolina": "nc"}
+HCMC_COUNTRY_VALUES = {"hochiminh city", "ho chi minh city"}
 
 
 def clean_text(value):
@@ -76,6 +89,26 @@ def normalize_country(value):
     if text is None:
         return None
     return COUNTRY_ALIASES.get(text.lower(), text)
+
+
+def normalize_city(country_value, city_value):
+    """Fix entries where a city or US state was recorded in the Country column."""
+    country = clean_text(country_value)
+    city = clean_text(city_value)
+    key = (country or "").lower()
+    if key in HCMC_COUNTRY_VALUES:
+        if city is None or city.lower() in {"vietnam", "hochiminh city", "ho chi minh city", "ho chi minh"}:
+            return "Ho Chi Minh City"
+        return city
+    if key in US_STATES:
+        state = US_STATES[key]
+        if city is None:
+            return state
+        parts = [part.strip().lower() for part in city.split(",")]
+        if state.lower() in parts or US_STATE_ABBR[state] in parts[1:]:
+            return city
+        return f"{city}, {state}"
+    return city
 
 
 def is_http(value) -> bool:
@@ -151,6 +184,7 @@ def main() -> int:
     excluded = Counter()
     usa_merged = 0
     country_fixes = Counter()
+    country_normalized = Counter()
 
     for row in range(FIRST_DATA_ROW, ws.max_row + 1):
         cell = {key: ws[f"{letter}{row}"] for key, letter in COLUMNS.items()}
@@ -178,6 +212,9 @@ def main() -> int:
 
         country_raw = raw["country"]
         country = normalize_country(country_raw)
+        cleaned_country = clean_text(country_raw)
+        if cleaned_country and country != cleaned_country:
+            country_normalized[f"{cleaned_country} -> {country}"] += 1
         if isinstance(country_raw, str) and country_raw.strip().lower() == "united states":
             usa_merged += 1
         if isinstance(country_raw, str) and clean_text(country_raw) != country_raw:
@@ -198,7 +235,7 @@ def main() -> int:
             "startDate": start,
             "endDate": end,
             "country": country,
-            "city": clean_text(raw["city"]),
+            "city": normalize_city(country_raw, raw["city"]),
             "location": clean_text(raw["location"]),
             "organizer": clean_text(raw["organizer"]),
             "frequency": clean_text(raw["frequency"]),
@@ -230,6 +267,7 @@ def main() -> int:
     print(f"Excluded rows: {sum(excluded.values())} {dict(excluded)}")
     print(f"Exhibitor list Available: {avail}, Not Available: {len(shows) - avail}")
     print(f"'United States' merged into 'USA': {usa_merged}")
+    print(f"Country normalization: {dict(country_normalized)}")
     print(f"Country whitespace fixes: {dict(country_fixes)}")
     print(f"Flagship shows: {sum(1 for s in shows if s['flagship'])}")
     print(f"Countries: {len({s['country'] for s in shows})}")
