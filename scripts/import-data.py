@@ -100,6 +100,8 @@ def normalize_city(country_value, city_value):
         if city is None or city.lower() in {"vietnam", "hochiminh city", "ho chi minh city", "ho chi minh"}:
             return "Ho Chi Minh City"
         return city
+    if city and city.lower() in {"hochiminh city", "ho chi minh"}:
+        return "Ho Chi Minh City"
     if key in US_STATES:
         state = US_STATES[key]
         if city is None:

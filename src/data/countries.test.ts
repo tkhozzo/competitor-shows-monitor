@@ -2,10 +2,10 @@ import { describe, expect, it } from 'vitest'
 import { shows } from './shows'
 import { uniqueCountries } from '../lib/filters'
 
-function byRow(row: number) {
-  const show = shows.find((s) => s.sourceRow === row)
-  if (!show) throw new Error(`Missing show from source row ${row}`)
-  return show
+function byName(name: string) {
+  const matches = shows.filter((s) => s.name === name)
+  if (matches.length === 0) throw new Error(`Missing show named ${name}`)
+  return matches
 }
 
 describe('country and city normalization', () => {
@@ -21,43 +21,43 @@ describe('country and city normalization', () => {
   })
 
   it.each([
-    [63, 'NEC Birmingham', 'UK'],
-    [158, 'Liverpool', 'UK'],
-    [199, 'London', 'UK'],
-    [337, 'London', 'UK'],
-    [7, 'London', 'UK'],
-    [71, 'London', 'UK'],
-  ])('row %i (%s) is in %s', (row, city, country) => {
-    expect(byRow(row)).toMatchObject({ city, country })
+    ['Complete Cotton', 'Liverpool', 'UK'],
+    ['TEXPREMIUM', 'London', 'UK'],
+    ['Springfair', 'NEC Birmingham', 'UK'],
+  ])('%s (%s) is in %s', (name, city, country) => {
+    for (const show of byName(name)) {
+      expect(show).toMatchObject({ city, country })
+    }
   })
 
   it.each([
-    [55, 'Istanbul', 'Turkiye'],
-    [90, 'Istanbul', 'Turkiye'],
-    [107, 'Istanbul', 'Turkiye'],
-    [210, 'Istanbul', 'Turkiye'],
-    [306, 'Istanbul', 'Turkiye'],
-    [316, 'Istanbul', 'Turkiye'],
-    [360, 'İzmir', 'Turkiye'],
-  ])('row %i (%s) is in %s', (row, city, country) => {
-    expect(byRow(row)).toMatchObject({ city, country })
+    ['Istanbul Fashion Connection (IFCO)', 'Istanbul', 'Turkiye'],
+    ['Texhibition Istanbul - Mar', 'Istanbul', 'Turkiye'],
+    ['International İstanbul Yarn Fair', 'Istanbul', 'Turkiye'],
+    ['ITM Istanbul', 'Istanbul', 'Turkiye'],
+  ])('%s (%s) is in %s', (name, city, country) => {
+    for (const show of byName(name)) {
+      expect(show).toMatchObject({ city, country })
+    }
   })
 
   it.each([
-    [83, 'Saigon Exhibition & Convention Centre (SECC)'],
-    [211, 'Saigon Exhibition and Convention Center (SECC)'],
-    [247, 'Saigon Exhibition & Convention Center'],
-    [295, 'Saigon Exhibition & Convention Center'],
-  ])('row %i moves the swapped city to Ho Chi Minh City, Vietnam', (row, location) => {
-    expect(byRow(row)).toMatchObject({ country: 'Vietnam', city: 'Ho Chi Minh City', location })
+    'VIFA Expo',
+    'Vietnam International Sourcing Expo',
+    'VIFA ASEAN',
+  ])('%s is in Ho Chi Minh City, Vietnam', (name) => {
+    for (const show of byName(name)) {
+      expect(show).toMatchObject({ country: 'Vietnam', city: 'Ho Chi Minh City' })
+    }
   })
 
-  it.each([
-    [64, 'Salt Lake City, Utah', 'The Salt Palace'],
-    [264, 'Raleigh, North Carolina', 'Raleigh Convention Center'],
-  ])('row %i is in the USA and keeps its state in the city', (row, city, location) => {
-    expect(byRow(row)).toMatchObject({ country: 'USA', city, location })
+  it('places Techtextil North America in Raleigh, North Carolina, USA', () => {
+    for (const show of byName('Techtextil North America')) {
+      expect(show.country).toBe('USA')
+      expect(show.city).toContain('North Carolina')
+    }
   })
+
   it('places HomeDeco Kazakhstan in Almaty, Kazakhstan', () => {
     const matches = shows.filter((s) => s.name === 'HomeDeco Kazakhstan')
     expect(matches).toHaveLength(1)

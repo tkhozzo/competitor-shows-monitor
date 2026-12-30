@@ -390,7 +390,7 @@
     "organizer": "Eurovet",
     "frequency": "Twice a year",
     "nextEdition": "2028",
-    "productGroups": "Fabrics, lace, embroidery, OEM/ODM, accessories, elastics, fiber, tech & more.",
+    "productGroups": "Fabrics, lace, embroidery, OEM/ODM, accessories, elastics, fiber, tech & more.​",
     "applicationAreas": "lingerie and swimwear",
     "spaceSqm": null,
     "numExhibitors": "400",
@@ -1007,7 +1007,7 @@
     "numAttendees": "5,000+ visitors",
     "attendeeCountries": null,
     "website": "tftexpo.com/en",
-    "websiteUrl": "https://tftexpo.com/en",
+    "websiteUrl": "http://tftexpo.com/en",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -1065,7 +1065,7 @@
     "numAttendees": "7,000+ visitors",
     "attendeeCountries": null,
     "website": "texworld-paris.fr.messefrankfurt.com",
-    "websiteUrl": "https://texworld-paris.fr.messefrankfurt.com",
+    "websiteUrl": "http://texworld-paris.fr.messefrankfurt.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -1276,8 +1276,66 @@
     "flagship": false
   },
   {
+    "id": "r48",
+    "sourceRow": 48,
+    "name": "Dhaka International Textile & Garment Machinery Exhibition (DTG)",
+    "month": "Jan",
+    "dateDisplay": "28-31 Jan",
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-31",
+    "country": "Bangladesh",
+    "city": "Dhaka",
+    "location": "International Convention City Bashundhara (ICCB)",
+    "organizer": "Bangladesh Textile Mills Association (BTMA) and Yorkers Trade & Marketing Service Co., Ltd.",
+    "frequency": "Annual",
+    "nextEdition": "2028",
+    "productGroups": "textile and apparel, accessories, fibers, filaments, fabrics, yarns, dyestuff, pigments and textile chemicals",
+    "applicationAreas": null,
+    "spaceSqm": null,
+    "numExhibitors": "1000",
+    "exhibitorCountries": "32",
+    "numAttendees": "37,479 visitors",
+    "attendeeCountries": null,
+    "website": "https://dtg.chanchao.com.tw/",
+    "websiteUrl": "https://dtg.chanchao.com.tw/",
+    "exhibitorListStatus": "Not Available",
+    "exhibitorListUrl": null,
+    "pastExhibitorListUrl": null,
+    "remarks": null,
+    "flagship": false
+  },
+  {
     "id": "r47",
     "sourceRow": 47,
+    "name": "Dhaka International Textile and Apparel Accessories Exhibition (DitaTex)",
+    "month": "Jan",
+    "dateDisplay": "28-31 Jan",
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-31",
+    "country": "Bangladesh",
+    "city": "Dhaka",
+    "location": "International Convention City Bashundhara (ICCB)",
+    "organizer": "Chan Chao International Co., Ltd",
+    "frequency": "Annual",
+    "nextEdition": "2028",
+    "productGroups": "fibers, filaments, yarns, fabrics by processing, fabrics by structural and accessories",
+    "applicationAreas": null,
+    "spaceSqm": "25000",
+    "numExhibitors": "1,000+",
+    "exhibitorCountries": "32",
+    "numAttendees": "36,000+ visitors",
+    "attendeeCountries": "32",
+    "website": "https://dtg.chanchao.com.tw/VisitorExhibitor",
+    "websiteUrl": "https://dtg.chanchao.com.tw/VisitorExhibitor",
+    "exhibitorListStatus": "Not Available",
+    "exhibitorListUrl": null,
+    "pastExhibitorListUrl": null,
+    "remarks": null,
+    "flagship": false
+  },
+  {
+    "id": "r49",
+    "sourceRow": 49,
     "name": "Berlin Fashion Week",
     "month": "Jan",
     "dateDisplay": "29 Jan-1 Feb",
@@ -1305,8 +1363,8 @@
     "flagship": false
   },
   {
-    "id": "r48",
-    "sourceRow": 48,
+    "id": "r50",
+    "sourceRow": 50,
     "name": "Rota Textile Expo Athens",
     "month": "Jan",
     "dateDisplay": "29 Jan-1 Feb",
@@ -1326,7 +1384,7 @@
     "numAttendees": "10,000+ expected",
     "attendeeCountries": null,
     "website": "rotatextileexpo.gr",
-    "websiteUrl": "https://rotatextileexpo.gr",
+    "websiteUrl": "http://rotatextileexpo.gr",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://rota.gr/en/exhibition-category/%CF%84%CF%81%CE%AD%CF%87%CE%BF%CF%85%CF%83%CE%B5%CF%82-%CE%B5%CE%BA%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-en/",
@@ -1334,8 +1392,8 @@
     "flagship": false
   },
   {
-    "id": "r49",
-    "sourceRow": 49,
+    "id": "r51",
+    "sourceRow": 51,
     "name": "FFaNY Market Week New York - Feb",
     "month": "Feb",
     "dateDisplay": "1-5 Feb",
@@ -1355,7 +1413,7 @@
     "numAttendees": null,
     "attendeeCountries": null,
     "website": "www.ffany.org",
-    "websiteUrl": "https://www.ffany.org",
+    "websiteUrl": "http://www.ffany.org",
     "exhibitorListStatus": "Available",
     "exhibitorListUrl": "https://www.ffany.org/brands",
     "pastExhibitorListUrl": "https://www.ffany.org/brands",
@@ -1363,8 +1421,8 @@
     "flagship": false
   },
   {
-    "id": "r51",
-    "sourceRow": 51,
+    "id": "r53",
+    "sourceRow": 53,
     "name": "C!PRINT Lyon",
     "month": "Feb",
     "dateDisplay": "2-4 Feb",
@@ -1392,8 +1450,8 @@
     "flagship": false
   },
   {
-    "id": "r52",
-    "sourceRow": 52,
+    "id": "r54",
+    "sourceRow": 54,
     "name": "Copenhagen International Fashion Fair (CIFF) - (A/W)",
     "month": "Feb",
     "dateDisplay": "2-4 Feb",
@@ -1421,8 +1479,8 @@
     "flagship": false
   },
   {
-    "id": "r54",
-    "sourceRow": 54,
+    "id": "r56",
+    "sourceRow": 56,
     "name": "IFLS + EICI (Colombia)",
     "month": "Feb",
     "dateDisplay": "2-5 Feb",
@@ -1450,8 +1508,8 @@
     "flagship": false
   },
   {
-    "id": "r50",
-    "sourceRow": 50,
+    "id": "r52",
+    "sourceRow": 52,
     "name": "India Fashion Forum (IFF)",
     "month": "Feb",
     "dateDisplay": "2-3 Feb",
@@ -1479,8 +1537,8 @@
     "flagship": false
   },
   {
-    "id": "r53",
-    "sourceRow": 53,
+    "id": "r55",
+    "sourceRow": 55,
     "name": "Milano Unica - (A/W)",
     "month": "Feb",
     "dateDisplay": "2-4 Feb",
@@ -1508,8 +1566,8 @@
     "flagship": false
   },
   {
-    "id": "r55",
-    "sourceRow": 55,
+    "id": "r57",
+    "sourceRow": 57,
     "name": "Istanbul Fashion Connection (IFCO)",
     "month": "Feb",
     "dateDisplay": "3-6 Feb",
@@ -1537,8 +1595,8 @@
     "flagship": false
   },
   {
-    "id": "r56",
-    "sourceRow": 56,
+    "id": "r58",
+    "sourceRow": 58,
     "name": "Interfilière New York",
     "month": "Feb",
     "dateDisplay": "4-5 Feb",
@@ -1550,7 +1608,7 @@
     "organizer": "Comexposium",
     "frequency": "Annual",
     "nextEdition": "2028",
-    "productGroups": "Fabrics, lace, embroidery, OEM/ODM, accessories, elastics, fiber, tech & more.",
+    "productGroups": "Fabrics, lace, embroidery, OEM/ODM, accessories, elastics, fiber, tech & more.​",
     "applicationAreas": "intimate apparel, swimwear, and activewear",
     "spaceSqm": null,
     "numExhibitors": "70+",
@@ -1558,7 +1616,7 @@
     "numAttendees": "500+ visitors",
     "attendeeCountries": null,
     "website": "www.interfiliere-newyork.com",
-    "websiteUrl": "https://www.interfiliere-newyork.com",
+    "websiteUrl": "http://www.interfiliere-newyork.com",
     "exhibitorListStatus": "Available",
     "exhibitorListUrl": "https://www.interfiliere-newyork.com/list-of-exhibitors",
     "pastExhibitorListUrl": "https://www.interfiliere-newyork.com/list-of-exhibitors",
@@ -1566,8 +1624,8 @@
     "flagship": false
   },
   {
-    "id": "r57",
-    "sourceRow": 57,
+    "id": "r59",
+    "sourceRow": 59,
     "name": "Momad - (A/W)",
     "month": "Feb",
     "dateDisplay": "4-6 Feb",
@@ -1588,64 +1646,6 @@
     "attendeeCountries": null,
     "website": "https://www.ifema.es/en/momad",
     "websiteUrl": "https://www.ifema.es/en/momad",
-    "exhibitorListStatus": "Not Available",
-    "exhibitorListUrl": null,
-    "pastExhibitorListUrl": null,
-    "remarks": null,
-    "flagship": false
-  },
-  {
-    "id": "r59",
-    "sourceRow": 59,
-    "name": "Dhaka International Textile & Garment Machinery Exhibition (DTG)",
-    "month": "Feb",
-    "dateDisplay": "5-8 Feb",
-    "startDate": "2027-02-05",
-    "endDate": "2027-02-08",
-    "country": "Bangladesh",
-    "city": "Dhaka",
-    "location": "International Convention City Bashundhara (ICCB)",
-    "organizer": "Bangladesh Textile Mills Association (BTMA) and Yorkers Trade & Marketing Service Co., Ltd.",
-    "frequency": "Annual",
-    "nextEdition": "2028",
-    "productGroups": "textile and apparel, accessories, fibers, filaments, fabrics, yarns, dyestuff, pigments and textile chemicals",
-    "applicationAreas": null,
-    "spaceSqm": null,
-    "numExhibitors": "1000",
-    "exhibitorCountries": "32",
-    "numAttendees": "37,479 visitors",
-    "attendeeCountries": null,
-    "website": "https://dtg.chanchao.com.tw/",
-    "websiteUrl": "https://dtg.chanchao.com.tw/",
-    "exhibitorListStatus": "Not Available",
-    "exhibitorListUrl": null,
-    "pastExhibitorListUrl": null,
-    "remarks": null,
-    "flagship": false
-  },
-  {
-    "id": "r58",
-    "sourceRow": 58,
-    "name": "Dhaka International Textile and Apparel Accessories Exhibition (DitaTex)",
-    "month": "Feb",
-    "dateDisplay": "5-8 Feb",
-    "startDate": "2027-02-05",
-    "endDate": "2027-02-08",
-    "country": "Bangladesh",
-    "city": "Dhaka",
-    "location": "International Convention City Bashundhara (ICCB)",
-    "organizer": "Chan Chao International Co., Ltd",
-    "frequency": "Annual",
-    "nextEdition": "2028",
-    "productGroups": "fibers, filaments, yarns, fabrics by processing, fabrics by structural and accessories",
-    "applicationAreas": null,
-    "spaceSqm": "25000",
-    "numExhibitors": "1,000+",
-    "exhibitorCountries": "32",
-    "numAttendees": "36,000+ visitors",
-    "attendeeCountries": "32",
-    "website": "https://dtg.chanchao.com.tw/VisitorExhibitor",
-    "websiteUrl": "https://dtg.chanchao.com.tw/VisitorExhibitor",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -2080,7 +2080,7 @@
     "numAttendees": "60,000 visitors",
     "attendeeCountries": null,
     "website": "wohnschau.com",
-    "websiteUrl": "https://wohnschau.com",
+    "websiteUrl": "http://wohnschau.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -2254,7 +2254,7 @@
     "numAttendees": "tbc",
     "attendeeCountries": null,
     "website": "www.inlegmash-expo.ru",
-    "websiteUrl": "https://www.inlegmash-expo.ru",
+    "websiteUrl": "http://www.inlegmash-expo.ru",
     "exhibitorListStatus": "Available",
     "exhibitorListUrl": "https://www.inlegmash-expo.ru/en/exhibition/exhibitors/",
     "pastExhibitorListUrl": "https://www.inlegmash-expo.ru/en/exhibition/exhibitors/",
@@ -2291,8 +2291,37 @@
     "flagship": false
   },
   {
-    "id": "r84",
-    "sourceRow": 84,
+    "id": "r82",
+    "sourceRow": 82,
+    "name": "Vienna Interior Days",
+    "month": "Feb",
+    "dateDisplay": "25-26 Feb",
+    "startDate": "2027-02-25",
+    "endDate": "2027-02-26",
+    "country": "Austria",
+    "city": "Vienna",
+    "location": "MAK – Museum of Applied Arts",
+    "organizer": "Austrian Exhibition Experts GmbH",
+    "frequency": "Annual",
+    "nextEdition": "2028",
+    "productGroups": "innovative solutions for materials, lighting, textiles, furniture, and technical systems for both residential and commercial interiors",
+    "applicationAreas": "privacy and shading systems, wall and floor coverings, acoustics, lighting design, and both decorative and functional elements.",
+    "spaceSqm": null,
+    "numExhibitors": "470",
+    "exhibitorCountries": null,
+    "numAttendees": "10,000+ visitors",
+    "attendeeCountries": null,
+    "website": "vienna-interiordays.at",
+    "websiteUrl": "http://vienna-interiordays.at",
+    "exhibitorListStatus": "Not Available",
+    "exhibitorListUrl": null,
+    "pastExhibitorListUrl": null,
+    "remarks": null,
+    "flagship": false
+  },
+  {
+    "id": "r85",
+    "sourceRow": 85,
     "name": "WHITE Milano - Spring",
     "month": "Feb",
     "dateDisplay": "25-28 Feb",
@@ -2320,8 +2349,8 @@
     "flagship": false
   },
   {
-    "id": "r82",
-    "sourceRow": 82,
+    "id": "r83",
+    "sourceRow": 83,
     "name": "Mod'Unica - Feb",
     "month": "Feb",
     "dateDisplay": "26-27 Feb",
@@ -2349,8 +2378,8 @@
     "flagship": false
   },
   {
-    "id": "r83",
-    "sourceRow": 83,
+    "id": "r84",
+    "sourceRow": 84,
     "name": "VIFA Expo",
     "month": "Feb",
     "dateDisplay": "26 Feb - 1 Mar",
@@ -2378,8 +2407,8 @@
     "flagship": false
   },
   {
-    "id": "r85",
-    "sourceRow": 85,
+    "id": "r86",
+    "sourceRow": 86,
     "name": "Garfab - TX Surat",
     "month": "Feb",
     "dateDisplay": "27 Feb – 1 Mar",
@@ -2407,8 +2436,8 @@
     "flagship": false
   },
   {
-    "id": "r86",
-    "sourceRow": 86,
+    "id": "r87",
+    "sourceRow": 87,
     "name": "FESPA Brasil",
     "month": "Mar",
     "dateDisplay": "1-4 Mar",
@@ -2436,8 +2465,8 @@
     "flagship": false
   },
   {
-    "id": "r87",
-    "sourceRow": 87,
+    "id": "r88",
+    "sourceRow": 88,
     "name": "JITAC European Textile Fair",
     "month": "Mar",
     "dateDisplay": "2-4 Mar",
@@ -2465,8 +2494,8 @@
     "flagship": false
   },
   {
-    "id": "r88",
-    "sourceRow": 88,
+    "id": "r89",
+    "sourceRow": 89,
     "name": "SpinExpo Shanghai - (S/S)",
     "month": "Mar",
     "dateDisplay": "2-4 Mar",
@@ -2480,7 +2509,7 @@
     "nextEdition": "2028",
     "productGroups": "yarns, fibres and knitwear",
     "applicationAreas": null,
-    "spaceSqm": "27,000",
+    "spaceSqm": "27000",
     "numExhibitors": "180",
     "exhibitorCountries": null,
     "numAttendees": "8,200 visitors",
@@ -2494,8 +2523,8 @@
     "flagship": false
   },
   {
-    "id": "r91",
-    "sourceRow": 91,
+    "id": "r92",
+    "sourceRow": 92,
     "name": "APPPEXPO",
     "month": "Mar",
     "dateDisplay": "3-6 Mar",
@@ -2523,8 +2552,8 @@
     "flagship": false
   },
   {
-    "id": "r92",
-    "sourceRow": 92,
+    "id": "r93",
+    "sourceRow": 93,
     "name": "Fashion Jewellery & Accessories Fair - (S/S)",
     "month": "Mar",
     "dateDisplay": "3-6 Mar",
@@ -2552,8 +2581,8 @@
     "flagship": false
   },
   {
-    "id": "r93",
-    "sourceRow": 93,
+    "id": "r94",
+    "sourceRow": 94,
     "name": "India mattresstech expo",
     "month": "Mar",
     "dateDisplay": "3-6 Mar",
@@ -2573,7 +2602,7 @@
     "numAttendees": "30,000+ visitors",
     "attendeeCountries": null,
     "website": "www.indiamattressexpo.com",
-    "websiteUrl": "https://www.indiamattressexpo.com",
+    "websiteUrl": "http://www.indiamattressexpo.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -2581,8 +2610,8 @@
     "flagship": false
   },
   {
-    "id": "r89",
-    "sourceRow": 89,
+    "id": "r90",
+    "sourceRow": 90,
     "name": "Preview in Daegu",
     "month": "Mar",
     "dateDisplay": "3-5 Mar",
@@ -2610,8 +2639,8 @@
     "flagship": false
   },
   {
-    "id": "r90",
-    "sourceRow": 90,
+    "id": "r91",
+    "sourceRow": 91,
     "name": "Texhibition Istanbul - Mar",
     "month": "Mar",
     "dateDisplay": "3-5 Mar",
@@ -2639,8 +2668,8 @@
     "flagship": false
   },
   {
-    "id": "r94",
-    "sourceRow": 94,
+    "id": "r95",
+    "sourceRow": 95,
     "name": "Design Shanghai",
     "month": "Mar",
     "dateDisplay": "4-7 Mar",
@@ -2668,8 +2697,8 @@
     "flagship": false
   },
   {
-    "id": "r95",
-    "sourceRow": 95,
+    "id": "r96",
+    "sourceRow": 96,
     "name": "TRANOÏ Men",
     "month": "Mar",
     "dateDisplay": "4-7 Mar",
@@ -2697,8 +2726,8 @@
     "flagship": false
   },
   {
-    "id": "r96",
-    "sourceRow": 96,
+    "id": "r97",
+    "sourceRow": 97,
     "name": "Functional Textiles Shanghai - (S/S)",
     "month": "Mar",
     "dateDisplay": "8-9 Mar",
@@ -2726,8 +2755,8 @@
     "flagship": false
   },
   {
-    "id": "r97",
-    "sourceRow": 97,
+    "id": "r98",
+    "sourceRow": 98,
     "name": "Performance Days Shanghai - (S/S)",
     "month": "Mar",
     "dateDisplay": "8-9 Mar",
@@ -2755,66 +2784,8 @@
     "flagship": false
   },
   {
-    "id": "r98",
-    "sourceRow": 98,
-    "name": "STYLE Bangkok",
-    "month": "Mar",
-    "dateDisplay": "10-14 Mar",
-    "startDate": "2027-03-10",
-    "endDate": "2027-03-14",
-    "country": "Thailand",
-    "city": "Bangkok",
-    "location": "QSNCC",
-    "organizer": "the Department of International Trade Promotion at the Ministry of Commerce",
-    "frequency": "Annual",
-    "nextEdition": "2028",
-    "productGroups": "furniture, home décor, gifts, kitchenware, toys, stationery, wellness, spa products, fashion items, fabrics",
-    "applicationAreas": null,
-    "spaceSqm": null,
-    "numExhibitors": "400",
-    "exhibitorCountries": null,
-    "numAttendees": null,
-    "attendeeCountries": null,
-    "website": "https://www.stylebangkokfair.com/",
-    "websiteUrl": "https://www.stylebangkokfair.com/",
-    "exhibitorListStatus": "Not Available",
-    "exhibitorListUrl": null,
-    "pastExhibitorListUrl": "https://www.stylebangkokfair.com/?page=exhibitor&para=Exhibitor%20List%202025",
-    "remarks": null,
-    "flagship": false
-  },
-  {
     "id": "r99",
     "sourceRow": 99,
-    "name": "Vienna Interior Days",
-    "month": "Mar",
-    "dateDisplay": "10-14 Mar",
-    "startDate": "2027-03-10",
-    "endDate": "2027-03-14",
-    "country": "Austria",
-    "city": "Vienna",
-    "location": "MAK – Museum of Applied Arts",
-    "organizer": "Austrian Exhibition Experts GmbH",
-    "frequency": "Annual",
-    "nextEdition": "2028",
-    "productGroups": "innovative solutions for materials, lighting, textiles, furniture, and technical systems for both residential and commercial interiors",
-    "applicationAreas": "privacy and shading systems, wall and floor coverings, acoustics, lighting design, and both decorative and functional elements.",
-    "spaceSqm": null,
-    "numExhibitors": "470",
-    "exhibitorCountries": null,
-    "numAttendees": "10,000+ visitors",
-    "attendeeCountries": null,
-    "website": "vienna-interiordays.at",
-    "websiteUrl": "https://vienna-interiordays.at",
-    "exhibitorListStatus": "Not Available",
-    "exhibitorListUrl": null,
-    "pastExhibitorListUrl": null,
-    "remarks": null,
-    "flagship": false
-  },
-  {
-    "id": "r100",
-    "sourceRow": 100,
     "name": "F&A Show",
     "month": "Mar",
     "dateDisplay": "12-14 Mar",
@@ -2844,35 +2815,6 @@
   {
     "id": "r101",
     "sourceRow": 101,
-    "name": "International Fashion Jewelry & Accessories Show (IFJAG)",
-    "month": "Mar",
-    "dateDisplay": "12-14 Mar",
-    "startDate": "2027-03-12",
-    "endDate": "2027-03-14",
-    "country": "USA",
-    "city": "Charlotte",
-    "location": "Embassy Suites by Hilton Charlotte, Charlotte, North Carolina",
-    "organizer": "The International Fashion Jewelry and Accessory Group",
-    "frequency": "3 times per year",
-    "nextEdition": "2028",
-    "productGroups": "fashion jewelry, sterling silver jewelry and accessories including watches, handbags, belts, scarves, hair accessories",
-    "applicationAreas": null,
-    "spaceSqm": null,
-    "numExhibitors": "200+",
-    "exhibitorCountries": null,
-    "numAttendees": "N/A",
-    "attendeeCountries": null,
-    "website": "https://ifjag.com/",
-    "websiteUrl": "https://ifjag.com/",
-    "exhibitorListStatus": "Not Available",
-    "exhibitorListUrl": null,
-    "pastExhibitorListUrl": null,
-    "remarks": null,
-    "flagship": false
-  },
-  {
-    "id": "r103",
-    "sourceRow": 103,
     "name": "Central Asia Fashion (CAF) - (S/S)",
     "month": "Mar",
     "dateDisplay": "14-16 Mar",
@@ -2892,7 +2834,7 @@
     "numAttendees": "12,000 visitors",
     "attendeeCountries": null,
     "website": "fashionexpo.kz",
-    "websiteUrl": "https://fashionexpo.kz",
+    "websiteUrl": "http://fashionexpo.kz",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://fashionexpo.kz/en/list-of-participants",
@@ -2900,8 +2842,8 @@
     "flagship": false
   },
   {
-    "id": "r102",
-    "sourceRow": 102,
+    "id": "r100",
+    "sourceRow": 100,
     "name": "Manchester Signature Show (Mar)",
     "month": "Mar",
     "dateDisplay": "14-16 Mar",
@@ -2929,8 +2871,8 @@
     "flagship": false
   },
   {
-    "id": "r104",
-    "sourceRow": 104,
+    "id": "r102",
+    "sourceRow": 102,
     "name": "IHGF Delhi Fair - Spring",
     "month": "Mar",
     "dateDisplay": "15-19 Mar",
@@ -2958,8 +2900,8 @@
     "flagship": false
   },
   {
-    "id": "r105",
-    "sourceRow": 105,
+    "id": "r103",
+    "sourceRow": 103,
     "name": "INTERFABRIC - Spring",
     "month": "Mar",
     "dateDisplay": "16-18 Mar",
@@ -2979,7 +2921,7 @@
     "numAttendees": "30,000+ visitors",
     "attendeeCountries": null,
     "website": "en.intertkan.ru",
-    "websiteUrl": "https://en.intertkan.ru",
+    "websiteUrl": "http://en.intertkan.ru",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://catalog.intertkan.ru/en/expositions/exposition/5679-interfabric-2025-spring.html.html",
@@ -2987,8 +2929,8 @@
     "flagship": false
   },
   {
-    "id": "r107",
-    "sourceRow": 107,
+    "id": "r105",
+    "sourceRow": 105,
     "name": "International İstanbul Yarn Fair",
     "month": "Mar",
     "dateDisplay": "17-19 Mar",
@@ -3016,8 +2958,8 @@
     "flagship": false
   },
   {
-    "id": "r106",
-    "sourceRow": 106,
+    "id": "r104",
+    "sourceRow": 104,
     "name": "Performance Days Munich - Spring",
     "month": "Mar",
     "dateDisplay": "17-18 Mar",
@@ -3045,8 +2987,8 @@
     "flagship": false
   },
   {
-    "id": "r108",
-    "sourceRow": 108,
+    "id": "r106",
+    "sourceRow": 106,
     "name": "FASHION INDUSTRY International Trade Fair Apparel and Textile",
     "month": "Mar",
     "dateDisplay": "18-21 Mar",
@@ -3074,8 +3016,8 @@
     "flagship": false
   },
   {
-    "id": "r109",
-    "sourceRow": 109,
+    "id": "r107",
+    "sourceRow": 107,
     "name": "Festival textile manufacture",
     "month": "Mar",
     "dateDisplay": "19-21 Mar",
@@ -3103,8 +3045,37 @@
     "flagship": false
   },
   {
-    "id": "r110",
-    "sourceRow": 110,
+    "id": "r108",
+    "sourceRow": 108,
+    "name": "Comocrea Textile Design Show",
+    "month": "Mar",
+    "dateDisplay": "22-23 Mar",
+    "startDate": "2027-03-22",
+    "endDate": "2027-03-23",
+    "country": "Italy",
+    "city": "Cernobbio",
+    "location": "Villa Erba in Cernobbio",
+    "organizer": "Comocrea Expo Srl.",
+    "frequency": "Annual",
+    "nextEdition": "2028",
+    "productGroups": "Textile design",
+    "applicationAreas": null,
+    "spaceSqm": null,
+    "numExhibitors": "41",
+    "exhibitorCountries": null,
+    "numAttendees": null,
+    "attendeeCountries": null,
+    "website": "http://www.comocrea.com/",
+    "websiteUrl": "http://www.comocrea.com/",
+    "exhibitorListStatus": "Not Available",
+    "exhibitorListUrl": null,
+    "pastExhibitorListUrl": "https://www.comocrea.com/f/2/7/eventi/20-21-ottobre-2025-comocrea-textile-design-show-villa-erba/#exhibitors",
+    "remarks": null,
+    "flagship": false
+  },
+  {
+    "id": "r109",
+    "sourceRow": 109,
     "name": "Shanghai International Fashion Accessories Expo",
     "month": "Mar",
     "dateDisplay": "22-24 Mar",
@@ -3132,8 +3103,8 @@
     "flagship": false
   },
   {
-    "id": "r112",
-    "sourceRow": 112,
+    "id": "r111",
+    "sourceRow": 111,
     "name": "Shanghai International Fashion Jewelry Expo",
     "month": "Mar",
     "dateDisplay": "22-24 Mar",
@@ -3161,8 +3132,8 @@
     "flagship": false
   },
   {
-    "id": "r111",
-    "sourceRow": 111,
+    "id": "r110",
+    "sourceRow": 110,
     "name": "Shanghai International Hat, Scarf, Glove and Fashion Accessories Expo",
     "month": "Mar",
     "dateDisplay": "22-24 Mar",
@@ -3190,37 +3161,8 @@
     "flagship": false
   },
   {
-    "id": "r113",
-    "sourceRow": 113,
-    "name": "Comocrea Textile Design Show",
-    "month": "Mar",
-    "dateDisplay": "23-24 Mar",
-    "startDate": "2027-03-23",
-    "endDate": "2027-03-24",
-    "country": "Italy",
-    "city": "Cernobbio",
-    "location": "Villa Erba in Cernobbio",
-    "organizer": "Comocrea Expo Srl.",
-    "frequency": "Annual",
-    "nextEdition": "2028",
-    "productGroups": "Textile design",
-    "applicationAreas": null,
-    "spaceSqm": null,
-    "numExhibitors": "41",
-    "exhibitorCountries": null,
-    "numAttendees": null,
-    "attendeeCountries": null,
-    "website": "http://www.comocrea.com/",
-    "websiteUrl": "http://www.comocrea.com/",
-    "exhibitorListStatus": "Not Available",
-    "exhibitorListUrl": null,
-    "pastExhibitorListUrl": "https://www.comocrea.com/f/2/7/eventi/20-21-ottobre-2025-comocrea-textile-design-show-villa-erba/#exhibitors",
-    "remarks": null,
-    "flagship": false
-  },
-  {
-    "id": "r114",
-    "sourceRow": 114,
+    "id": "r112",
+    "sourceRow": 112,
     "name": "ExpoPrint & ConverFlexo",
     "month": "Mar",
     "dateDisplay": "24-28 Mar",
@@ -3248,8 +3190,8 @@
     "flagship": false
   },
   {
-    "id": "r115",
-    "sourceRow": 115,
+    "id": "r113",
+    "sourceRow": 113,
     "name": "China (Shenzhen) International Brand Underwear Fair (SIUF)",
     "month": "Mar",
     "dateDisplay": "25-27 Mar",
@@ -3277,8 +3219,8 @@
     "flagship": false
   },
   {
-    "id": "r116",
-    "sourceRow": 116,
+    "id": "r114",
+    "sourceRow": 114,
     "name": "Colombo International Yarn & Fabric Show",
     "month": "Mar",
     "dateDisplay": "25-27 Mar",
@@ -3306,8 +3248,8 @@
     "flagship": false
   },
   {
-    "id": "r117",
-    "sourceRow": 117,
+    "id": "r115",
+    "sourceRow": 115,
     "name": "Interfurniture",
     "month": "Mar",
     "dateDisplay": "25-27 Mar",
@@ -3335,8 +3277,8 @@
     "flagship": false
   },
   {
-    "id": "r118",
-    "sourceRow": 118,
+    "id": "r116",
+    "sourceRow": 116,
     "name": "HomeDeco Kazakhstan",
     "month": "Mar",
     "dateDisplay": "28-30 Mar",
@@ -3350,7 +3292,7 @@
     "nextEdition": "2028",
     "productGroups": "textiles for bedrooms and bathrooms to window decorations such as sun protection systems and curtains, kitchen utensils and HoReCa products like dishes, blankets, pillows,cutlery, cleaning agents, towels, bathrobes, home accessories, and decorative items",
     "applicationAreas": "Home textiles",
-    "spaceSqm": "6,000",
+    "spaceSqm": "6000",
     "numExhibitors": "100",
     "exhibitorCountries": null,
     "numAttendees": "5,000+ visitors",
@@ -3364,8 +3306,8 @@
     "flagship": false
   },
   {
-    "id": "r119",
-    "sourceRow": 119,
+    "id": "r117",
+    "sourceRow": 117,
     "name": "Japan Grand Shoes Collection & National Sandals Fair - (A/W)",
     "month": "Mar",
     "dateDisplay": "30-31 Mar",
@@ -3393,8 +3335,8 @@
     "flagship": false
   },
   {
-    "id": "r120",
-    "sourceRow": 120,
+    "id": "r118",
+    "sourceRow": 118,
     "name": "APLF Leather",
     "month": "Mar",
     "dateDisplay": "31 Mar - 2 Apr",
@@ -3422,8 +3364,8 @@
     "flagship": false
   },
   {
-    "id": "r121",
-    "sourceRow": 121,
+    "id": "r119",
+    "sourceRow": 119,
     "name": "Fashion Access/ Cashmere World",
     "month": "Mar",
     "dateDisplay": "31 Mar - 2 Apr",
@@ -3451,8 +3393,8 @@
     "flagship": false
   },
   {
-    "id": "r122",
-    "sourceRow": 122,
+    "id": "r120",
+    "sourceRow": 120,
     "name": "BALKAN TEXTILE",
     "month": "Apr",
     "dateDisplay": "1-3 Apr",
@@ -3480,8 +3422,8 @@
     "flagship": false
   },
   {
-    "id": "r123",
-    "sourceRow": 123,
+    "id": "r121",
+    "sourceRow": 121,
     "name": "Morocco Fashion Style & Tex",
     "month": "Apr",
     "dateDisplay": "1-4 Apr",
@@ -3509,8 +3451,8 @@
     "flagship": false
   },
   {
-    "id": "r124",
-    "sourceRow": 124,
+    "id": "r122",
+    "sourceRow": 122,
     "name": "h+h cologne",
     "month": "Apr",
     "dateDisplay": "2-4 Apr",
@@ -3538,8 +3480,8 @@
     "flagship": false
   },
   {
-    "id": "r125",
-    "sourceRow": 125,
+    "id": "r123",
+    "sourceRow": 123,
     "name": "YarnCon",
     "month": "Apr",
     "dateDisplay": "3-4 Apr",
@@ -3567,8 +3509,8 @@
     "flagship": false
   },
   {
-    "id": "r126",
-    "sourceRow": 126,
+    "id": "r124",
+    "sourceRow": 124,
     "name": "AFF(Asia Fashion Fair) Osaka",
     "month": "Apr",
     "dateDisplay": "6-8 Apr",
@@ -3596,8 +3538,8 @@
     "flagship": false
   },
   {
-    "id": "r127",
-    "sourceRow": 127,
+    "id": "r125",
+    "sourceRow": 125,
     "name": "FESPA Global Print Expo",
     "month": "Apr",
     "dateDisplay": "6-9 Apr",
@@ -3625,8 +3567,8 @@
     "flagship": false
   },
   {
-    "id": "r131",
-    "sourceRow": 131,
+    "id": "r129",
+    "sourceRow": 129,
     "name": "BAG EXPO TOKYO - (A/W)",
     "month": "Apr",
     "dateDisplay": "7-9 Apr",
@@ -3654,8 +3596,8 @@
     "flagship": false
   },
   {
-    "id": "r129",
-    "sourceRow": 129,
+    "id": "r127",
+    "sourceRow": 127,
     "name": "FaW TOKYO - Fashion World Tokyo - Spring",
     "month": "Apr",
     "dateDisplay": "7-9 Apr",
@@ -3683,8 +3625,8 @@
     "flagship": false
   },
   {
-    "id": "r130",
-    "sourceRow": 130,
+    "id": "r128",
+    "sourceRow": 128,
     "name": "MADE in JAPAN EXPORT FAIR - Spring",
     "month": "Apr",
     "dateDisplay": "7-9 Apr",
@@ -3704,7 +3646,7 @@
     "numAttendees": "25,000+ visitors",
     "attendeeCountries": null,
     "website": "www.fashion-tokyo.jp",
-    "websiteUrl": "https://www.fashion-tokyo.jp",
+    "websiteUrl": "http://www.fashion-tokyo.jp",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://www.jfex.jp/sum/en-gb/search/2026m125/directory.html#/",
@@ -3712,8 +3654,8 @@
     "flagship": false
   },
   {
-    "id": "r133",
-    "sourceRow": 133,
+    "id": "r131",
+    "sourceRow": 131,
     "name": "Plug In Editoria - Apr",
     "month": "Apr",
     "dateDisplay": "7-9 Apr",
@@ -3741,8 +3683,8 @@
     "flagship": false
   },
   {
-    "id": "r128",
-    "sourceRow": 128,
+    "id": "r126",
+    "sourceRow": 126,
     "name": "TEXTILE EXPO Tokyo (Concurrent: Fashion Sourcing Expo) - Spring",
     "month": "Apr",
     "dateDisplay": "7-9 Apr",
@@ -3770,8 +3712,8 @@
     "flagship": false
   },
   {
-    "id": "r134",
-    "sourceRow": 134,
+    "id": "r132",
+    "sourceRow": 132,
     "name": "Vietnam Saigon Fabric & Garment Accessories Expo",
     "month": "Apr",
     "dateDisplay": "7-10 Apr",
@@ -3799,8 +3741,8 @@
     "flagship": false
   },
   {
-    "id": "r132",
-    "sourceRow": 132,
+    "id": "r130",
+    "sourceRow": 130,
     "name": "WELLNESS & SPORTS EXPO - Spring",
     "month": "Apr",
     "dateDisplay": "7-9 Apr",
@@ -3828,8 +3770,8 @@
     "flagship": false
   },
   {
-    "id": "r136",
-    "sourceRow": 136,
+    "id": "r134",
+    "sourceRow": 134,
     "name": "The National Women's Show - Calgary",
     "month": "Apr",
     "dateDisplay": "10-11 Apr",
@@ -3857,8 +3799,8 @@
     "flagship": false
   },
   {
-    "id": "r135",
-    "sourceRow": 135,
+    "id": "r133",
+    "sourceRow": 133,
     "name": "The Wool Festival & Fabric Fair",
     "month": "Apr",
     "dateDisplay": "10-11 Apr",
@@ -3886,8 +3828,8 @@
     "flagship": false
   },
   {
-    "id": "r137",
-    "sourceRow": 137,
+    "id": "r135",
+    "sourceRow": 135,
     "name": "Allgäu Needlework Fair Oberstdorf",
     "month": "Apr",
     "dateDisplay": "11-12 Apr",
@@ -3907,7 +3849,7 @@
     "numAttendees": "N/A",
     "attendeeCountries": null,
     "website": "www.allgaeuer-nadelstiche.de",
-    "websiteUrl": "https://www.allgaeuer-nadelstiche.de",
+    "websiteUrl": "http://www.allgaeuer-nadelstiche.de",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -3915,8 +3857,8 @@
     "flagship": false
   },
   {
-    "id": "r139",
-    "sourceRow": 139,
+    "id": "r137",
+    "sourceRow": 137,
     "name": "Global Sources Lifestyle Show - Phase 1",
     "month": "Apr",
     "dateDisplay": "11-14 Apr",
@@ -3944,8 +3886,8 @@
     "flagship": false
   },
   {
-    "id": "r138",
-    "sourceRow": 138,
+    "id": "r136",
+    "sourceRow": 136,
     "name": "Sutraa The Indian Fashion Exhibition",
     "month": "Apr",
     "dateDisplay": "11-12 Apr",
@@ -3973,8 +3915,8 @@
     "flagship": false
   },
   {
-    "id": "r141",
-    "sourceRow": 141,
+    "id": "r139",
+    "sourceRow": 139,
     "name": "Fast Textile",
     "month": "Apr",
     "dateDisplay": "13-15 Apr",
@@ -3994,7 +3936,7 @@
     "numAttendees": "30,000+ visitors",
     "attendeeCountries": null,
     "website": "fasttextile.com",
-    "websiteUrl": "https://fasttextile.com",
+    "websiteUrl": "http://fasttextile.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://fasttextile.com/en/directory/",
@@ -4002,8 +3944,8 @@
     "flagship": false
   },
   {
-    "id": "r140",
-    "sourceRow": 140,
+    "id": "r138",
+    "sourceRow": 138,
     "name": "Functional Fabric Fair - Spring",
     "month": "Apr",
     "dateDisplay": "13-15 Apr",
@@ -4031,8 +3973,8 @@
     "flagship": false
   },
   {
-    "id": "r142",
-    "sourceRow": 142,
+    "id": "r140",
+    "sourceRow": 140,
     "name": "Indonesia Footwear Summit",
     "month": "Apr",
     "dateDisplay": "13-15 Apr",
@@ -4060,8 +4002,8 @@
     "flagship": false
   },
   {
-    "id": "r144",
-    "sourceRow": 144,
+    "id": "r142",
+    "sourceRow": 142,
     "name": "China Interdye",
     "month": "Apr",
     "dateDisplay": "14-16 Apr",
@@ -4089,8 +4031,8 @@
     "flagship": false
   },
   {
-    "id": "r145",
-    "sourceRow": 145,
+    "id": "r143",
+    "sourceRow": 143,
     "name": "Fashion Source Shenzhen - (S/S)",
     "month": "Apr",
     "dateDisplay": "14-16 Apr",
@@ -4118,8 +4060,8 @@
     "flagship": false
   },
   {
-    "id": "r147",
-    "sourceRow": 147,
+    "id": "r145",
+    "sourceRow": 145,
     "name": "INATEX",
     "month": "Apr",
     "dateDisplay": "14-17 Apr",
@@ -4147,8 +4089,8 @@
     "flagship": false
   },
   {
-    "id": "r150",
-    "sourceRow": 150,
+    "id": "r148",
+    "sourceRow": 148,
     "name": "INDO DYECHEM",
     "month": "Apr",
     "dateDisplay": "14-17 Apr",
@@ -4176,8 +4118,8 @@
     "flagship": false
   },
   {
-    "id": "r148",
-    "sourceRow": 148,
+    "id": "r146",
+    "sourceRow": 146,
     "name": "INDO INTERTEX - Indonesia International Textile & Garment Expo",
     "month": "Apr",
     "dateDisplay": "14-17 Apr",
@@ -4205,8 +4147,8 @@
     "flagship": false
   },
   {
-    "id": "r149",
-    "sourceRow": 149,
+    "id": "r147",
+    "sourceRow": 147,
     "name": "INDO TEXPRINT",
     "month": "Apr",
     "dateDisplay": "14-17 Apr",
@@ -4234,8 +4176,8 @@
     "flagship": false
   },
   {
-    "id": "r146",
-    "sourceRow": 146,
+    "id": "r144",
+    "sourceRow": 144,
     "name": "JFW Tokyo Textile Scope - (S/S)",
     "month": "Apr",
     "dateDisplay": "14-16 Apr",
@@ -4263,8 +4205,8 @@
     "flagship": false
   },
   {
-    "id": "r143",
-    "sourceRow": 143,
+    "id": "r141",
+    "sourceRow": 141,
     "name": "Kingpins Amsterdam - Spring",
     "month": "Apr",
     "dateDisplay": "14-15 Apr",
@@ -4292,8 +4234,8 @@
     "flagship": false
   },
   {
-    "id": "r152",
-    "sourceRow": 152,
+    "id": "r150",
+    "sourceRow": 150,
     "name": "Ivory Coast Fashion Expo",
     "month": "Apr",
     "dateDisplay": "15-17 Apr",
@@ -4321,8 +4263,8 @@
     "flagship": false
   },
   {
-    "id": "r151",
-    "sourceRow": 151,
+    "id": "r149",
+    "sourceRow": 149,
     "name": "Nantong International High-end Textile Industry Expo",
     "month": "Apr",
     "dateDisplay": "15-17 Apr",
@@ -4350,8 +4292,8 @@
     "flagship": false
   },
   {
-    "id": "r153",
-    "sourceRow": 153,
+    "id": "r151",
+    "sourceRow": 151,
     "name": "Fibers & Yarns Exhibition",
     "month": "Apr",
     "dateDisplay": "16-18 Apr",
@@ -4379,8 +4321,8 @@
     "flagship": false
   },
   {
-    "id": "r154",
-    "sourceRow": 154,
+    "id": "r152",
+    "sourceRow": 152,
     "name": "Dapper Day Expo - (S/S)",
     "month": "Apr",
     "dateDisplay": "17-18 Apr",
@@ -4408,8 +4350,8 @@
     "flagship": false
   },
   {
-    "id": "r155",
-    "sourceRow": 155,
+    "id": "r153",
+    "sourceRow": 153,
     "name": "Womens Lifestyle Expo - Wellington",
     "month": "Apr",
     "dateDisplay": "18-19 Apr",
@@ -4437,8 +4379,8 @@
     "flagship": false
   },
   {
-    "id": "r158",
-    "sourceRow": 158,
+    "id": "r156",
+    "sourceRow": 156,
     "name": "Complete Cotton",
     "month": "Apr",
     "dateDisplay": "19-29 Apr",
@@ -4466,8 +4408,8 @@
     "flagship": false
   },
   {
-    "id": "r156",
-    "sourceRow": 156,
+    "id": "r154",
+    "sourceRow": 154,
     "name": "Global Sources Lifestyle Show - Phase 2",
     "month": "Apr",
     "dateDisplay": "19-21 Apr",
@@ -4495,8 +4437,8 @@
     "flagship": false
   },
   {
-    "id": "r157",
-    "sourceRow": 157,
+    "id": "r155",
+    "sourceRow": 155,
     "name": "福建晉江鞋業展晉江鞋體博會",
     "month": "Apr",
     "dateDisplay": "19-22 Apr",
@@ -4524,8 +4466,8 @@
     "flagship": false
   },
   {
-    "id": "r159",
-    "sourceRow": 159,
+    "id": "r157",
+    "sourceRow": 157,
     "name": "Premiere Vision Montreal",
     "month": "Apr",
     "dateDisplay": "20-21 Apr",
@@ -4553,8 +4495,8 @@
     "flagship": false
   },
   {
-    "id": "r160",
-    "sourceRow": 160,
+    "id": "r158",
+    "sourceRow": 158,
     "name": "Trendz Show - April",
     "month": "Apr",
     "dateDisplay": "20-30 Apr",
@@ -4582,8 +4524,8 @@
     "flagship": false
   },
   {
-    "id": "r161",
-    "sourceRow": 161,
+    "id": "r159",
+    "sourceRow": 159,
     "name": "11th International Textile Supply Chain Industry Expo",
     "month": "Apr",
     "dateDisplay": "21-23 Apr",
@@ -4611,8 +4553,8 @@
     "flagship": false
   },
   {
-    "id": "r164",
-    "sourceRow": 164,
+    "id": "r162",
+    "sourceRow": 162,
     "name": "AYSAF Exhibition - Spring",
     "month": "Apr",
     "dateDisplay": "21-24 Apr",
@@ -4640,8 +4582,8 @@
     "flagship": false
   },
   {
-    "id": "r162",
-    "sourceRow": 162,
+    "id": "r160",
+    "sourceRow": 160,
     "name": "Link Fashion Apparel Exhibition",
     "month": "Apr",
     "dateDisplay": "21-23 Apr",
@@ -4669,8 +4611,8 @@
     "flagship": false
   },
   {
-    "id": "r163",
-    "sourceRow": 163,
+    "id": "r161",
+    "sourceRow": 161,
     "name": "Techtextil",
     "month": "Apr",
     "dateDisplay": "21-24 Apr",
@@ -4698,8 +4640,8 @@
     "flagship": false
   },
   {
-    "id": "r165",
-    "sourceRow": 165,
+    "id": "r163",
+    "sourceRow": 163,
     "name": "Texprocess",
     "month": "Apr",
     "dateDisplay": "21-24 Apr",
@@ -4727,8 +4669,8 @@
     "flagship": false
   },
   {
-    "id": "r167",
-    "sourceRow": 167,
+    "id": "r165",
+    "sourceRow": 165,
     "name": "Global Sourcing Fair for Vietnam",
     "month": "Apr",
     "dateDisplay": "22-24 Apr",
@@ -4756,8 +4698,8 @@
     "flagship": false
   },
   {
-    "id": "r166",
-    "sourceRow": 166,
+    "id": "r164",
+    "sourceRow": 164,
     "name": "Kazakhstan International Textile and Machinery Exhibition (KITME)",
     "month": "Apr",
     "dateDisplay": "22-26 Apr",
@@ -4777,7 +4719,7 @@
     "numAttendees": "5,000+ visitors",
     "attendeeCountries": null,
     "website": "kitme.kz",
-    "websiteUrl": "https://kitme.kz",
+    "websiteUrl": "http://kitme.kz",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -4785,8 +4727,8 @@
     "flagship": false
   },
   {
-    "id": "r169",
-    "sourceRow": 169,
+    "id": "r167",
+    "sourceRow": 167,
     "name": "Dychem Texprocess",
     "month": "Apr",
     "dateDisplay": "23-25 Apr",
@@ -4814,8 +4756,8 @@
     "flagship": false
   },
   {
-    "id": "r168",
-    "sourceRow": 168,
+    "id": "r166",
+    "sourceRow": 166,
     "name": "INDIGO Denim Show - Spring",
     "month": "Apr",
     "dateDisplay": "23-25 Apr",
@@ -4843,8 +4785,8 @@
     "flagship": false
   },
   {
-    "id": "r170",
-    "sourceRow": 170,
+    "id": "r168",
+    "sourceRow": 168,
     "name": "TexIndia",
     "month": "Apr",
     "dateDisplay": "23-25 Apr",
@@ -4872,8 +4814,8 @@
     "flagship": false
   },
   {
-    "id": "r171",
-    "sourceRow": 171,
+    "id": "r169",
+    "sourceRow": 169,
     "name": "YARNEX",
     "month": "Apr",
     "dateDisplay": "23-25 Apr",
@@ -4901,8 +4843,8 @@
     "flagship": false
   },
   {
-    "id": "r172",
-    "sourceRow": 172,
+    "id": "r170",
+    "sourceRow": 170,
     "name": "Fabrics, Accessories & Beyond",
     "month": "Apr",
     "dateDisplay": "26-28 Apr",
@@ -4930,8 +4872,8 @@
     "flagship": false
   },
   {
-    "id": "r173",
-    "sourceRow": 173,
+    "id": "r171",
+    "sourceRow": 171,
     "name": "TexStyle Expo",
     "month": "Apr",
     "dateDisplay": "26-28 Apr",
@@ -4959,8 +4901,8 @@
     "flagship": false
   },
   {
-    "id": "r176",
-    "sourceRow": 176,
+    "id": "r174",
+    "sourceRow": 174,
     "name": "Fashion InStyle",
     "month": "Apr",
     "dateDisplay": "27-30 Apr",
@@ -4988,8 +4930,8 @@
     "flagship": false
   },
   {
-    "id": "r175",
-    "sourceRow": 175,
+    "id": "r173",
+    "sourceRow": 173,
     "name": "Global Sources Fashion",
     "month": "Apr",
     "dateDisplay": "27-30 Apr",
@@ -5017,8 +4959,8 @@
     "flagship": false
   },
   {
-    "id": "r174",
-    "sourceRow": 174,
+    "id": "r172",
+    "sourceRow": 172,
     "name": "TextileExpo Uzbekistan (Spring)",
     "month": "Apr",
     "dateDisplay": "27-29 Apr",
@@ -5046,8 +4988,8 @@
     "flagship": false
   },
   {
-    "id": "r177",
-    "sourceRow": 177,
+    "id": "r175",
+    "sourceRow": 175,
     "name": "Denimsandjeans India",
     "month": "Apr",
     "dateDisplay": "28-29 Apr",
@@ -5075,8 +5017,8 @@
     "flagship": false
   },
   {
-    "id": "r178",
-    "sourceRow": 178,
+    "id": "r176",
+    "sourceRow": 176,
     "name": "Canton Fair - Textile and Garment",
     "month": "May",
     "dateDisplay": "1-5 May",
@@ -5104,8 +5046,8 @@
     "flagship": false
   },
   {
-    "id": "r179",
-    "sourceRow": 179,
+    "id": "r177",
+    "sourceRow": 177,
     "name": "Gartex Texprocess Mumbai",
     "month": "May",
     "dateDisplay": "6-8 May",
@@ -5133,8 +5075,8 @@
     "flagship": false
   },
   {
-    "id": "r180",
-    "sourceRow": 180,
+    "id": "r178",
+    "sourceRow": 178,
     "name": "China Shaoxing Keqiao International Textile Expo - Spring",
     "month": "May",
     "dateDisplay": "7-9 May",
@@ -5162,8 +5104,8 @@
     "flagship": false
   },
   {
-    "id": "r183",
-    "sourceRow": 183,
+    "id": "r181",
+    "sourceRow": 181,
     "name": "Intershoes Portugal - (S/S)",
     "month": "May",
     "dateDisplay": "11-13 May",
@@ -5191,8 +5133,8 @@
     "flagship": false
   },
   {
-    "id": "r182",
-    "sourceRow": 182,
+    "id": "r180",
+    "sourceRow": 180,
     "name": "Intertex Portugal",
     "month": "May",
     "dateDisplay": "11-13 May",
@@ -5220,8 +5162,8 @@
     "flagship": false
   },
   {
-    "id": "r181",
-    "sourceRow": 181,
+    "id": "r179",
+    "sourceRow": 179,
     "name": "MAGIC Nashville",
     "month": "May",
     "dateDisplay": "11-12 May",
@@ -5249,8 +5191,8 @@
     "flagship": false
   },
   {
-    "id": "r184",
-    "sourceRow": 184,
+    "id": "r182",
+    "sourceRow": 182,
     "name": "Texprocess America",
     "month": "May",
     "dateDisplay": "11-13 May",
@@ -5278,8 +5220,37 @@
     "flagship": false
   },
   {
-    "id": "r185",
-    "sourceRow": 185,
+    "id": "r183",
+    "sourceRow": 183,
+    "name": "International Fashion Jewelry & Accessories Show (IFJAG)",
+    "month": "May",
+    "dateDisplay": "12-14 May",
+    "startDate": "2027-05-12",
+    "endDate": "2027-05-14",
+    "country": "USA",
+    "city": "Charlotte",
+    "location": "Embassy Suites by Hilton Charlotte, Charlotte, North Carolina",
+    "organizer": "The International Fashion Jewelry and Accessory Group",
+    "frequency": "3 times per year",
+    "nextEdition": "2028",
+    "productGroups": "fashion jewelry, sterling silver jewelry and accessories including watches, handbags, belts, scarves, hair accessories",
+    "applicationAreas": null,
+    "spaceSqm": null,
+    "numExhibitors": "200+",
+    "exhibitorCountries": null,
+    "numAttendees": "N/A",
+    "attendeeCountries": null,
+    "website": "https://ifjag.com/",
+    "websiteUrl": "https://ifjag.com/",
+    "exhibitorListStatus": "Not Available",
+    "exhibitorListUrl": null,
+    "pastExhibitorListUrl": null,
+    "remarks": null,
+    "flagship": false
+  },
+  {
+    "id": "r184",
+    "sourceRow": 184,
     "name": "Kingpins Shenzhen",
     "month": "May",
     "dateDisplay": "13-14 May",
@@ -5307,8 +5278,8 @@
     "flagship": false
   },
   {
-    "id": "r186",
-    "sourceRow": 186,
+    "id": "r185",
+    "sourceRow": 185,
     "name": "Partner MedienWerkstatt UG",
     "month": "May",
     "dateDisplay": "15-17 May",
@@ -5336,8 +5307,8 @@
     "flagship": false
   },
   {
-    "id": "r187",
-    "sourceRow": 187,
+    "id": "r186",
+    "sourceRow": 186,
     "name": "allfashion sourcing Cape Town",
     "month": "May",
     "dateDisplay": "18-20 May",
@@ -5357,7 +5328,7 @@
     "numAttendees": "17,885 visitors",
     "attendeeCountries": null,
     "website": "allfashionsourcing.za.messefrankfurt.com",
-    "websiteUrl": "https://allfashionsourcing.za.messefrankfurt.com",
+    "websiteUrl": "http://allfashionsourcing.za.messefrankfurt.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://allfashionsourcing.za.messefrankfurt.com/capetown/en/planning-preparation/2025-exhibitors.html",
@@ -5365,8 +5336,8 @@
     "flagship": false
   },
   {
-    "id": "r188",
-    "sourceRow": 188,
+    "id": "r187",
+    "sourceRow": 187,
     "name": "Interwoven Textile Fair by ITA - Spring",
     "month": "May",
     "dateDisplay": "18-20 May",
@@ -5394,15 +5365,15 @@
     "flagship": false
   },
   {
-    "id": "r189",
-    "sourceRow": 189,
+    "id": "r188",
+    "sourceRow": 188,
     "name": "Global Exhibition on Nonwoven & Hygiene Technology (GENTEXH)",
     "month": "May",
     "dateDisplay": "19-21 May",
     "startDate": "2027-05-19",
     "endDate": "2027-05-21",
     "country": "Vietnam",
-    "city": "Ho Chi Minh",
+    "city": "Ho Chi Minh City",
     "location": "Saigon Exhibition and Convention Center (SECC)",
     "organizer": "Radeecal Exhicon",
     "frequency": "Annual",
@@ -5423,8 +5394,8 @@
     "flagship": false
   },
   {
-    "id": "r190",
-    "sourceRow": 190,
+    "id": "r189",
+    "sourceRow": 189,
     "name": "Denim Première Vision",
     "month": "May",
     "dateDisplay": "20-21 May",
@@ -5452,8 +5423,8 @@
     "flagship": false
   },
   {
-    "id": "r191",
-    "sourceRow": 191,
+    "id": "r190",
+    "sourceRow": 190,
     "name": "廣州國際箱包皮展",
     "month": "May",
     "dateDisplay": "20-22 May",
@@ -5481,8 +5452,8 @@
     "flagship": false
   },
   {
-    "id": "r193",
-    "sourceRow": 193,
+    "id": "r192",
+    "sourceRow": 192,
     "name": "廣州國際鞋業展CSE",
     "month": "May",
     "dateDisplay": "20-22 May",
@@ -5510,8 +5481,8 @@
     "flagship": false
   },
   {
-    "id": "r192",
-    "sourceRow": 192,
+    "id": "r191",
+    "sourceRow": 191,
     "name": "廣州國際鞋類、皮革及工業設備展 Shoes Leather Guangzhou",
     "month": "May",
     "dateDisplay": "20-22 May",
@@ -5539,8 +5510,8 @@
     "flagship": false
   },
   {
-    "id": "r194",
-    "sourceRow": 194,
+    "id": "r193",
+    "sourceRow": 193,
     "name": "Tokyo Leather Fair - (S/S)",
     "month": "May",
     "dateDisplay": "21-22 May",
@@ -5568,8 +5539,8 @@
     "flagship": false
   },
   {
-    "id": "r195",
-    "sourceRow": 195,
+    "id": "r194",
+    "sourceRow": 194,
     "name": "Global Fashion Summit",
     "month": "May",
     "dateDisplay": "25-27 May",
@@ -5597,8 +5568,8 @@
     "flagship": false
   },
   {
-    "id": "r196",
-    "sourceRow": 196,
+    "id": "r195",
+    "sourceRow": 195,
     "name": "DOMOTEX asia/CHINA FLOOR",
     "month": "May",
     "dateDisplay": "26-28 May",
@@ -5626,8 +5597,8 @@
     "flagship": false
   },
   {
-    "id": "r197",
-    "sourceRow": 197,
+    "id": "r196",
+    "sourceRow": 196,
     "name": "Guang Fashion Guangzhou Fashion Apparel Supply Chain Expo",
     "month": "May",
     "dateDisplay": "26-28 May",
@@ -5655,8 +5626,8 @@
     "flagship": false
   },
   {
-    "id": "r198",
-    "sourceRow": 198,
+    "id": "r197",
+    "sourceRow": 197,
     "name": "International Trade Fair for the Shoe Machinery Industry and Shoe Materials (GIISMEX Guangzhou)",
     "month": "May",
     "dateDisplay": "27-29 May",
@@ -5684,8 +5655,8 @@
     "flagship": false
   },
   {
-    "id": "r199",
-    "sourceRow": 199,
+    "id": "r198",
+    "sourceRow": 198,
     "name": "TEXPREMIUM",
     "month": "Jun",
     "dateDisplay": "1-30 Jun",
@@ -5713,8 +5684,8 @@
     "flagship": false
   },
   {
-    "id": "r200",
-    "sourceRow": 200,
+    "id": "r199",
+    "sourceRow": 199,
     "name": "Blossom Première Vision - (S/S)",
     "month": "Jun",
     "dateDisplay": "2-3 Jun",
@@ -5738,6 +5709,35 @@
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
+    "remarks": null,
+    "flagship": false
+  },
+  {
+    "id": "r200",
+    "sourceRow": 200,
+    "name": "STYLE Bangkok",
+    "month": "Jun",
+    "dateDisplay": "2-6 Jun",
+    "startDate": "2027-06-02",
+    "endDate": "2027-06-06",
+    "country": "Thailand",
+    "city": "Bangkok",
+    "location": "QSNCC",
+    "organizer": "the Department of International Trade Promotion at the Ministry of Commerce",
+    "frequency": "Annual",
+    "nextEdition": "2028",
+    "productGroups": "furniture, home décor, gifts, kitchenware, toys, stationery, wellness, spa products, fashion items, fabrics",
+    "applicationAreas": null,
+    "spaceSqm": null,
+    "numExhibitors": "400",
+    "exhibitorCountries": null,
+    "numAttendees": null,
+    "attendeeCountries": null,
+    "website": "https://www.stylebangkokfair.com/",
+    "websiteUrl": "https://www.stylebangkokfair.com/",
+    "exhibitorListStatus": "Not Available",
+    "exhibitorListUrl": null,
+    "pastExhibitorListUrl": "https://www.stylebangkokfair.com/?page=exhibitor&para=Exhibitor%20List%202025",
     "remarks": null,
     "flagship": false
   },
@@ -5821,7 +5821,7 @@
     "numAttendees": null,
     "attendeeCountries": null,
     "website": "www.ffany.org",
-    "websiteUrl": "https://www.ffany.org",
+    "websiteUrl": "http://www.ffany.org",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://www.ffany.org/brands",
@@ -6082,7 +6082,7 @@
     "numAttendees": "30,000 visitors",
     "attendeeCountries": null,
     "website": "www.cshbox.com",
-    "websiteUrl": "https://www.cshbox.com",
+    "websiteUrl": "http://www.cshbox.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -6285,7 +6285,7 @@
     "numAttendees": "5,000+ visitors",
     "attendeeCountries": null,
     "website": "asia-textilesourcing.com",
-    "websiteUrl": "https://asia-textilesourcing.com",
+    "websiteUrl": "http://asia-textilesourcing.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -6343,7 +6343,7 @@
     "numAttendees": "5,000+ visitors",
     "attendeeCountries": null,
     "website": "textech-asia.com",
-    "websiteUrl": "https://textech-asia.com",
+    "websiteUrl": "http://textech-asia.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -6372,7 +6372,7 @@
     "numAttendees": "6,890+ buyers",
     "attendeeCountries": null,
     "website": "in.intexsouthasia.com",
-    "websiteUrl": "https://in.intexsouthasia.com",
+    "websiteUrl": "http://in.intexsouthasia.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://bd.intexsouthasia.com/exhibitor-partners",
@@ -6894,7 +6894,7 @@
     "numAttendees": "Around 67,000 trade visitors",
     "attendeeCountries": "20+",
     "website": "www.textileasia.com.pk/home.php?id=faisalabad",
-    "websiteUrl": "https://www.textileasia.com.pk/home.php?id=faisalabad",
+    "websiteUrl": "http://www.textileasia.com.pk/home.php?id=faisalabad",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://ecombri.com/tx2026lhr",
@@ -7242,7 +7242,7 @@
     "numAttendees": "5,000+ visitors",
     "attendeeCountries": null,
     "website": "tftexpo.com",
-    "websiteUrl": "https://tftexpo.com",
+    "websiteUrl": "http://tftexpo.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -7387,7 +7387,7 @@
     "numAttendees": "12,000 visitors",
     "attendeeCountries": null,
     "website": "fashionexpo.kz",
-    "websiteUrl": "https://fashionexpo.kz",
+    "websiteUrl": "http://fashionexpo.kz",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://fashionexpo.kz/en/list-of-participants",
@@ -7561,7 +7561,7 @@
     "numAttendees": null,
     "attendeeCountries": null,
     "website": "www.ffany.org",
-    "websiteUrl": "https://www.ffany.org",
+    "websiteUrl": "http://www.ffany.org",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://www.ffany.org/brands",
@@ -7619,7 +7619,7 @@
     "numAttendees": "6,000+ visitors",
     "attendeeCountries": null,
     "website": "america.us.messefrankfurt.com",
-    "websiteUrl": "https://america.us.messefrankfurt.com",
+    "websiteUrl": "http://america.us.messefrankfurt.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://techtextil-north-america.us.messefrankfurt.com/us/en/exhibitorsandproducts/exhibitorlist-25.html",
@@ -7677,7 +7677,7 @@
     "numAttendees": "6,944+",
     "attendeeCountries": "25+",
     "website": "in.intexsouthasia.com",
-    "websiteUrl": "https://in.intexsouthasia.com",
+    "websiteUrl": "http://in.intexsouthasia.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -7996,7 +7996,7 @@
     "numAttendees": "3,000+ visitors",
     "attendeeCountries": null,
     "website": "www.bvv.cz",
-    "websiteUrl": "https://www.bvv.cz",
+    "websiteUrl": "http://www.bvv.cz",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://www.ibvv.cz/en/event/styl-25020/brands?category=80529",
@@ -8315,7 +8315,7 @@
     "numAttendees": "7,000+ visitors",
     "attendeeCountries": null,
     "website": "texworld-paris.fr.messefrankfurt.com",
-    "websiteUrl": "https://texworld-paris.fr.messefrankfurt.com",
+    "websiteUrl": "http://texworld-paris.fr.messefrankfurt.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -8373,7 +8373,7 @@
     "numAttendees": "1,000+ buyers",
     "attendeeCountries": null,
     "website": "indiasourcingconclave.com",
-    "websiteUrl": "https://indiasourcingconclave.com",
+    "websiteUrl": "http://indiasourcingconclave.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -8431,7 +8431,7 @@
     "numAttendees": "1,6000+ visitors",
     "attendeeCountries": "35",
     "website": "textech-bangladesh.com",
-    "websiteUrl": "https://textech-bangladesh.com",
+    "websiteUrl": "http://textech-bangladesh.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -8510,7 +8510,7 @@
     "organizer": "Eurovet",
     "frequency": "Twice a year",
     "nextEdition": "2028",
-    "productGroups": "Fabrics, lace, embroidery, OEM/ODM, accessories, elastics, fiber, tech & more.",
+    "productGroups": "Fabrics, lace, embroidery, OEM/ODM, accessories, elastics, fiber, tech & more.​",
     "applicationAreas": "lingerie and swimwear",
     "spaceSqm": null,
     "numExhibitors": "400",
@@ -9214,7 +9214,7 @@
     "numAttendees": "15,000+ visitors",
     "attendeeCountries": null,
     "website": "www.lifestyle-expo.jp",
-    "websiteUrl": "https://www.lifestyle-expo.jp",
+    "websiteUrl": "http://www.lifestyle-expo.jp",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://www.lifestyle-expo.jp/summer/en-gb/search/2025/directory.html?page=5",
@@ -9243,7 +9243,7 @@
     "numAttendees": "12,000+ visitors",
     "attendeeCountries": null,
     "website": "nonwovenexpo.com",
-    "websiteUrl": "https://nonwovenexpo.com",
+    "websiteUrl": "http://nonwovenexpo.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -9301,7 +9301,7 @@
     "numAttendees": "N/A",
     "attendeeCountries": null,
     "website": "woll-stoffmesse.at",
-    "websiteUrl": "https://woll-stoffmesse.at",
+    "websiteUrl": "http://woll-stoffmesse.at",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -9330,7 +9330,7 @@
     "numAttendees": "30,000+ visitors",
     "attendeeCountries": null,
     "website": "en.intertkan.ru",
-    "websiteUrl": "https://en.intertkan.ru",
+    "websiteUrl": "http://en.intertkan.ru",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://catalog.intertkan.ru/en/expositions/exposition/5679-interfabric-2025-spring.html.html",
@@ -9620,7 +9620,7 @@
     "numAttendees": "25,000+ visitors",
     "attendeeCountries": null,
     "website": "www.fashion-tokyo.jp",
-    "websiteUrl": "https://www.fashion-tokyo.jp",
+    "websiteUrl": "http://www.fashion-tokyo.jp",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://www.jfex.jp/sum/en-gb/search/2026m125/directory.html#/",
@@ -9678,7 +9678,7 @@
     "numAttendees": "12,500+ visitors",
     "attendeeCountries": "70+",
     "website": "www.decorex.com",
-    "websiteUrl": "https://www.decorex.com",
+    "websiteUrl": "http://www.decorex.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://www.decorex.com/exhibitor/",
@@ -9881,7 +9881,7 @@
     "numAttendees": "5,000+ visitors",
     "attendeeCountries": null,
     "website": "en.interfiliere-shanghai.cn",
-    "websiteUrl": "https://en.interfiliere-shanghai.cn",
+    "websiteUrl": "http://en.interfiliere-shanghai.cn",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://en.interfiliere-shanghai.cn/exhibitor-list/",
@@ -10780,7 +10780,7 @@
     "numAttendees": "1,000 oversea buyers, 15,000+ visitors",
     "attendeeCountries": null,
     "website": "www.ap-texpo.com",
-    "websiteUrl": "https://www.ap-texpo.com",
+    "websiteUrl": "http://www.ap-texpo.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://ap-texpo.com/exhibitor-listing/",
@@ -11157,7 +11157,7 @@
     "numAttendees": "4,000+ visitors",
     "attendeeCountries": null,
     "website": "br.cems-yarnandfabric.com",
-    "websiteUrl": "https://br.cems-yarnandfabric.com",
+    "websiteUrl": "http://br.cems-yarnandfabric.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": null,
@@ -11215,7 +11215,7 @@
     "numAttendees": "30,000+ visitors",
     "attendeeCountries": null,
     "website": "fasttextile.com",
-    "websiteUrl": "https://fasttextile.com",
+    "websiteUrl": "http://fasttextile.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://fasttextile.com/en/directory/",
@@ -11331,7 +11331,7 @@
     "numAttendees": "26,600+ vistiors",
     "attendeeCountries": "109",
     "website": "www.itmaasiasingapore.com",
-    "websiteUrl": "https://www.itmaasiasingapore.com",
+    "websiteUrl": "http://www.itmaasiasingapore.com",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://vdma.eu/en/viewer/-/v2article/render/146630665",
@@ -11418,7 +11418,7 @@
     "numAttendees": null,
     "attendeeCountries": null,
     "website": "www.ffany.org",
-    "websiteUrl": "https://www.ffany.org",
+    "websiteUrl": "http://www.ffany.org",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://www.ffany.org/brands",
@@ -11621,7 +11621,7 @@
     "numAttendees": "67,000+ visitors",
     "attendeeCountries": null,
     "website": "www.textileasia.com.pk/home.php?id=karachi",
-    "websiteUrl": "https://www.textileasia.com.pk/home.php?id=karachi",
+    "websiteUrl": "http://www.textileasia.com.pk/home.php?id=karachi",
     "exhibitorListStatus": "Not Available",
     "exhibitorListUrl": null,
     "pastExhibitorListUrl": "https://ecombri.com/tx2026lhr",
