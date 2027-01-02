@@ -4,7 +4,7 @@ import {
   DEFAULT_FILTERS,
   filterShows,
   formatWindowLabel,
-  getDateWindow,
+  getActiveDateWindow,
   isDefaultFilters,
   uniqueCountries,
   type FilterState,
@@ -28,7 +28,7 @@ export function MonitorPage({ shows, today, onBack }: MonitorPageProps) {
 
   const countries = useMemo(() => uniqueCountries(shows), [shows])
   const visible = useMemo(() => filterShows(shows, filters, now), [shows, filters, now])
-  const windowLabel = formatWindowLabel(getDateWindow(now, filters.months))
+  const windowLabel = formatWindowLabel(getActiveDateWindow(now, filters))
 
   return (
     <div className="monitor">
@@ -41,6 +41,14 @@ export function MonitorPage({ shows, today, onBack }: MonitorPageProps) {
           )}
           <h1 className="monitor__title">Competitor Shows Monitor</h1>
         </div>
+        <button
+          type="button"
+          className={`button ${filters.currentMonthOnly ? 'button--active' : 'button--ghost'}`}
+          aria-pressed={filters.currentMonthOnly}
+          onClick={() => setFilters((prev) => ({ ...prev, currentMonthOnly: !prev.currentMonthOnly }))}
+        >
+          Current Month Shows
+        </button>
       </header>
 
       <FilterBar

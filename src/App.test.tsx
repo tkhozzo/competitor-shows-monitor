@@ -80,4 +80,23 @@ describe('MonitorPage', () => {
     await user.click(screen.getByRole('button', { name: 'Reset Filters' }))
     expect(screen.queryByRole('button', { name: 'Reset Filters' })).toBeNull()
   })
+
+  it('filters to the current month when clicking Current Month Shows', async () => {
+    const user = userEvent.setup()
+    const jan2 = new Date(2027, 0, 2)
+    render(<MonitorPage shows={shows} today={jan2} />)
+    const btn = screen.getByRole('button', { name: 'Current Month Shows' })
+    expect(btn.getAttribute('aria-pressed')).toBe('false')
+
+    await user.click(btn)
+    expect(btn.getAttribute('aria-pressed')).toBe('true')
+    const expectedJan = shows.filter((s) => s.startDate >= '2027-01-01' && s.startDate <= '2027-01-31').length
+    expect(screen.getByText(`Showing ${expectedJan} shows (Jan 2027)`)).toBeTruthy()
+    expect(screen.getByTestId('show-grid').children).toHaveLength(expectedJan)
+
+    // Changing the Months dropdown exits current-month-only mode
+    await user.selectOptions(screen.getByLabelText('Months'), '2')
+    expect(btn.getAttribute('aria-pressed')).toBe('false')
+    expect(screen.getByText(/Jan 2027 – Mar 2027/)).toBeTruthy()
+  })
 })

@@ -62,7 +62,7 @@ export function FilterBar({ filters, countries, columns, onChange, onColumnsChan
         id="filter-months"
         label="Months"
         value={filters.months}
-        onChange={(months) => onChange({ ...filters, months })}
+        onChange={(months) => onChange({ ...filters, months, currentMonthOnly: false })}
       >
         {MONTH_OPTIONS.map((n) => (
           <option key={n} value={n}>

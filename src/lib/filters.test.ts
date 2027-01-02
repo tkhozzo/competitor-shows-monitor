@@ -5,6 +5,7 @@ import {
   exhibitorListLabel,
   filterShows,
   formatWindowLabel,
+  getActiveDateWindow,
   getDateWindow,
   sortShows,
   uniqueCountries,
@@ -57,6 +58,17 @@ describe('date window', () => {
 
   it('Dec 30, 2026 + 6 months covers Dec 2026 through Jun 2027', () => {
     expect(getDateWindow(DEC_30_2026, 6)).toEqual({ start: '2026-12-01', end: '2027-06-30' })
+  })
+
+  it('currentMonthOnly covers only the current month and formats as a single month', () => {
+    const jan2 = new Date(2027, 0, 2)
+    const w = getActiveDateWindow(jan2, { months: 3, currentMonthOnly: true })
+    expect(w).toEqual({ start: '2027-01-01', end: '2027-01-31' })
+    expect(formatWindowLabel(w)).toBe('Jan 2027')
+    const current = filterShows(shows, { ...DEFAULT_FILTERS, currentMonthOnly: true }, jan2)
+    const expected = shows.filter((s) => s.startDate >= '2027-01-01' && s.startDate <= '2027-01-31')
+    expect(current).toHaveLength(expected.length)
+    expect(current.length).toBeGreaterThan(0)
   })
 
   it('handles February end-of-month in a non-leap and leap year', () => {

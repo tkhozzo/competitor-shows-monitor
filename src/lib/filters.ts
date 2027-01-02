@@ -7,6 +7,8 @@ export interface FilterState {
   sort: SortOrder
   /** Number of coming months after the current month (1-6). */
   months: number
+  /** When true, show only the current month (overrides `months`). */
+  currentMonthOnly: boolean
   /** Country name, or "all". */
   country: string
   availability: AvailabilityFilter
@@ -17,6 +19,7 @@ export const MONTH_OPTIONS = [1, 2, 3, 4, 5, 6] as const
 export const DEFAULT_FILTERS: FilterState = {
   sort: 'asc',
   months: 3,
+  currentMonthOnly: false,
   country: 'all',
   availability: 'all',
 }
@@ -59,8 +62,14 @@ export function formatMonthYear(iso: string): string {
   return `${MONTH_NAMES[m - 1]} ${y}`
 }
 
+export function getActiveDateWindow(today: Date, filters: Pick<FilterState, 'months' | 'currentMonthOnly'>): DateWindow {
+  return getDateWindow(today, filters.currentMonthOnly ? 0 : filters.months)
+}
+
 export function formatWindowLabel(window: DateWindow): string {
-  return `${formatMonthYear(window.start)} – ${formatMonthYear(window.end)}`
+  const startLabel = formatMonthYear(window.start)
+  const endLabel = formatMonthYear(window.end)
+  return startLabel === endLabel ? startLabel : `${startLabel} – ${endLabel}`
 }
 
 export function isInWindow(show: Show, window: DateWindow): boolean {
@@ -79,7 +88,7 @@ export function sortShows(shows: Show[], order: SortOrder): Show[] {
 }
 
 export function filterShows(shows: Show[], filters: FilterState, today: Date): Show[] {
-  const window = getDateWindow(today, filters.months)
+  const window = getActiveDateWindow(today, filters)
   const matched = shows.filter(
     (show) =>
       isInWindow(show, window) &&
@@ -97,6 +106,7 @@ export function isDefaultFilters(filters: FilterState): boolean {
   return (
     filters.sort === DEFAULT_FILTERS.sort &&
     filters.months === DEFAULT_FILTERS.months &&
+    filters.currentMonthOnly === DEFAULT_FILTERS.currentMonthOnly &&
     filters.country === DEFAULT_FILTERS.country &&
     filters.availability === DEFAULT_FILTERS.availability
   )
