@@ -12,6 +12,7 @@ import {
 import { FilterBar } from './FilterBar'
 import { ShowCard } from './ShowCard'
 import { ShowModal } from './ShowModal'
+import { SuggestShowModal } from './SuggestShowModal'
 
 interface MonitorPageProps {
   shows: Show[]
@@ -24,6 +25,7 @@ export function MonitorPage({ shows, today, onBack }: MonitorPageProps) {
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS)
   const [columns, setColumns] = useState<2 | 3>(3)
   const [selected, setSelected] = useState<Show | null>(null)
+  const [suggestOpen, setSuggestOpen] = useState(false)
   const now = useMemo(() => today ?? new Date(), [today])
 
   const countries = useMemo(() => uniqueCountries(shows), [shows])
@@ -41,14 +43,19 @@ export function MonitorPage({ shows, today, onBack }: MonitorPageProps) {
           )}
           <h1 className="monitor__title">Competitor Shows Monitor</h1>
         </div>
-        <button
-          type="button"
-          className={`button ${filters.currentMonthOnly ? 'button--active' : 'button--ghost'}`}
-          aria-pressed={filters.currentMonthOnly}
-          onClick={() => setFilters((prev) => ({ ...prev, currentMonthOnly: !prev.currentMonthOnly }))}
-        >
-          Current Month Shows
-        </button>
+        <div className="monitor__actions">
+          <button
+            type="button"
+            className={`button ${filters.currentMonthOnly ? 'button--active' : 'button--ghost'}`}
+            aria-pressed={filters.currentMonthOnly}
+            onClick={() => setFilters((prev) => ({ ...prev, currentMonthOnly: !prev.currentMonthOnly }))}
+          >
+            Current Month Shows
+          </button>
+          <button type="button" className="button button--ghost" onClick={() => setSuggestOpen(true)}>
+            Suggest Missing Show
+          </button>
+        </div>
       </header>
 
       <FilterBar
@@ -81,6 +88,7 @@ export function MonitorPage({ shows, today, onBack }: MonitorPageProps) {
       )}
 
       {selected && <ShowModal show={selected} onClose={() => setSelected(null)} />}
+      {suggestOpen && <SuggestShowModal onClose={() => setSuggestOpen(false)} />}
     </div>
   )
 }

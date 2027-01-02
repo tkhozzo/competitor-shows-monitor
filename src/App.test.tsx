@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { afterEach, describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import App from './App'
@@ -98,5 +98,50 @@ describe('MonitorPage', () => {
     await user.selectOptions(screen.getByLabelText('Months'), '2')
     expect(btn.getAttribute('aria-pressed')).toBe('false')
     expect(screen.getByText(/Jan 2027 – Mar 2027/)).toBeTruthy()
+  })
+
+  it('opens the suggest missing show form with name, url, and submit', async () => {
+    const user = userEvent.setup()
+    render(<MonitorPage shows={shows} today={today} />)
+    await user.click(screen.getByRole('button', { name: 'Suggest Missing Show' }))
+    const dialog = screen.getByRole('dialog', { name: 'Suggest Missing Show' })
+    expect(dialog).toBeTruthy()
+    expect(screen.getByLabelText('Show name')).toBeTruthy()
+    expect(screen.getByLabelText('URL')).toBeTruthy()
+    expect(screen.getByRole('button', { name: 'Submit' })).toBeTruthy()
+    await user.keyboard('{Escape}')
+    expect(screen.queryByRole('dialog', { name: 'Suggest Missing Show' })).toBeNull()
+  })
+it('submits a suggested show and renders the confirmation message', async () => {
+    const fetchMock = vi.fn().mockResolvedValue(new Response(null, { status: 200 }))
+    vi.stubGlobal('fetch', fetchMock)
+    try {
+      const user = userEvent.setup()
+      render(<MonitorPage shows={shows} today={today} />)
+      await user.click(screen.getByRole('button', { name: 'Suggest Missing Show' }))
+      const dialog = screen.getByRole('dialog', { name: 'Suggest Missing Show' })
+      await user.type(within(dialog).getByLabelText('Show name'), 'Test Expo')
+      await user.type(within(dialog).getByLabelText('URL'), 'https://example.com')
+      await user.click(within(dialog).getByRole('button', { name: 'Submit' }))
+
+      expect(
+        await within(dialog).findByText('Thanks. Your suggestion was submitted.'),
+      ).toBeTruthy()
+      expect(fetchMock).toHaveBeenCalledTimes(1)
+      const [endpoint, options] = fetchMock.mock.calls[0]
+      expect(endpoint).toBe('https://docs.google.com/forms/d/e/1FAIpQLSeo3E6q56KGh_6kgI1DbvM_kETDhrLGoesI33lcJBoezAMp1w/formResponse')
+      expect(options.method).toBe('POST')
+      expect(options.mode).toBe('no-cors')
+      expect(options.body).toBeInstanceOf(URLSearchParams)
+      const body = options.body as URLSearchParams
+      expect(body.get('entry.1161418934')).toBe('Test Expo')
+      expect(body.get('entry.382374297')).toBe('https://example.com/')
+      expect(body.toString()).toBe(new URLSearchParams({
+        'entry.1161418934': 'Test Expo',
+        'entry.382374297': 'https://example.com/',
+      }).toString())
+    } finally {
+      vi.unstubAllGlobals()
+    }
   })
 })

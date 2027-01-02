@@ -164,3 +164,17 @@ a { color: var(--accent); }
 @media (max-width: 560px) {
   .modal__row { grid-template-columns: 1fr; gap: 2px; }
 }
+
+.monitor__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.suggest { display: grid; gap: 14px; }
+.suggest__field { display: grid; gap: 4px; font-weight: 600; }
+.suggest__field input {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 400;
+}
+.suggest__error { margin: 0; color: #b42318; }
+.suggest__done { margin: 0; }
+.suggest .button { justify-self: start; }
